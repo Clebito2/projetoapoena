@@ -1,0 +1,510 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta Comercial - Apoena</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #00e800;
+            --color-background: #06192a;
+            --color-card: #0d2a45;
+            --color-text: #f0f8ff;
+            --color-text-muted: #a0aec0;
+            --font-body: 'Poppins', sans-serif;
+            --font-secondary: 'Merriweather', serif;
+        }
+        body {
+            margin: 0;
+            font-family: var(--font-body);
+            background-color: var(--color-background);
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+            background-attachment: fixed;
+            color: var(--color-text);
+            -webkit-font-smoothing: antialiased;
+            font-size: 16px;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            color: var(--color-text);
+        }
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; text-align: center; margin-bottom: 3rem; }
+        h3 { font-size: 1.25rem; }
+        h4 { font-size: 1.1rem; margin: 0; }
+        p { line-height: 1.6; color: var(--color-text-muted); }
+
+        .hero {
+            background-image: linear-gradient(rgba(4, 18, 31, 0.85), rgba(4, 18, 31, 0.85)), url('https://images.unsplash.com/photo-1554494583-c4e16298348c?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 5rem 0;
+        }
+        .hero .brand-green {
+            color: var(--color-primary);
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--color-text);
+        }
+
+        .card {
+            background-color: var(--color-card);
+            padding: 2rem;
+            border-radius: 0.5rem;
+            border-left: 4px solid var(--color-primary);
+        }
+        .card.diagnostic p {
+            font-family: var(--font-secondary);
+            font-style: italic;
+            font-size: 1.1rem;
+            color: var(--color-text);
+        }
+        
+        .action-plan {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+        .step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            width: 200px;
+        }
+        .step-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background-color: var(--color-primary);
+            color: var(--color-background);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+        .step .duration {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--color-text);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: var(--color-card);
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #1a3a5a;
+        }
+        th {
+            color: var(--color-text);
+            font-weight: 600;
+        }
+        tbody tr:last-child td {
+            border-bottom: none;
+        }
+        .text-right { text-align: right; }
+        
+        ul.scope-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        ul.scope-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .check-icon {
+            font-size: 1.5rem;
+            color: var(--color-primary);
+            margin-top: -4px;
+        }
+
+        .total-investment {
+            text-align: center;
+            background-color: #04121f;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            margin: 2rem 0;
+        }
+        .total-investment p {
+            margin: 0;
+            font-size: 1.25rem;
+        }
+        .total-investment .total-value {
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-top: 0.5rem;
+        }
+        .footer {
+            background-color: #000;
+            padding: 3rem 0;
+            text-align: center;
+        }
+        .footer img {
+            max-width: 200px;
+            margin-bottom: 2rem;
+        }
+        .footer p {
+            color: #777;
+            margin: 0.25rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Plano de Ação e Proposta para <span class="brand-green">Apoena</span></h1>
+            <p>Apresentado por Cléber Donato em: 16 de agosto de 2025</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="diagnosis">
+            <div class="container">
+                <h2>Diagnóstico Estratégico</h2>
+                <div class="card diagnostic">
+                    <p>"A empresa Apoena busca aumentar a quantidade de clientes na gestão de tráfego, focando em clientes de longo prazo, como profissionais liberais (médicos e advogados) que já possuem estrutura e experiência no mercado. O principal desafio é operacional, necessitando de alguém com o mesmo zelo e atenção para gerenciar campanhas e clientes. A empresa busca estruturar processos, automatizar tarefas com inteligência artificial e expandir a equipe para manter a qualidade e velocidade nas entregas. Atualmente, não há uma estrutura comercial formal, dependendo de indicações, e a empresa considera a possibilidade de prospectar clientes menores para treinar novos colaboradores."</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="action-plan">
+            <div class="container">
+                <h2>Nosso Plano de Ação (Macro)</h2>
+                <div class="action-plan">
+                    
+        <div class="step">
+            <div class="step-icon">1</div>
+            <div class="step-content">
+                <h3>Diagnóstico e Planejamento Estratégico</h3>
+                <p class="duration">2 semanas</p>
+                <p>Análise aprofundada da situação atual da Apoena, identificando oportunidades e desafios no funil de aquisição e retenção de clientes, estruturação de processos internos e uso de inteligência artificial. Definição de metas claras e KPIs.</p>
+            </div>
+        </div>
+    
+        <div class="step">
+            <div class="step-icon">2</div>
+            <div class="step-content">
+                <h3>Implementação de Processos e Automação</h3>
+                <p class="duration">4 semanas</p>
+                <p>Desenvolvimento e implementação de processos otimizados para a gestão de tráfego, incluindo a automação de tarefas repetitivas através de ferramentas de IA. Criação de um sistema de treinamento para novos colaboradores.</p>
+            </div>
+        </div>
+    
+        <div class="step">
+            <div class="step-icon">3</div>
+            <div class="step-content">
+                <h3>Estruturação Comercial e Expansão da Equipe</h3>
+                <p class="duration">6 semanas</p>
+                <p>Implementação de uma estrutura comercial formal, com foco em prospecção de clientes de longo prazo e desenvolvimento de um plano de carreira para os colaboradores. Ampliação da equipe com profissionais qualificados.</p>
+            </div>
+        </div>
+    
+        <div class="step">
+            <div class="step-icon">4</div>
+            <div class="step-content">
+                <h3>Monitoramento e Otimização Contínua</h3>
+                <p class="duration">Contínua</p>
+                <p>Acompanhamento constante dos resultados, identificando áreas de melhoria e implementando ajustes para garantir o alcance das metas estabelecidas. Elaboração de relatórios de desempenho para a tomada de decisões estratégicas.</p>
+            </div>
+        </div>
+    
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule">
+            <div class="container">
+                <h2>Cronograma de Entregáveis</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Etapa</th>
+                            <th>Entregável</th>
+                            <th>Responsável</th>
+                            <th class="text-right">Prazo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+        <tr>
+            <td>1</td>
+            <td>Relatório de Diagnóstico Detalhado</td>
+            <td>Consultor Líder</td>
+            <td class="text-right">7 dias</td>
+        </tr>
+    
+        <tr>
+            <td>1</td>
+            <td>Definição de KPIs e Metas</td>
+            <td>Consultor Líder</td>
+            <td class="text-right">3 dias</td>
+        </tr>
+    
+        <tr>
+            <td>2</td>
+            <td>Mapeamento de Processos de Gestão de Tráfego</td>
+            <td>Consultor Líder</td>
+            <td class="text-right">5 dias</td>
+        </tr>
+    
+        <tr>
+            <td>2</td>
+            <td>Implementação de Ferramentas de Automação com IA</td>
+            <td>Especialista em IA</td>
+            <td class="text-right">15 dias</td>
+        </tr>
+    
+        <tr>
+            <td>2</td>
+            <td>Criação de Manual de Treinamento</td>
+            <td>Consultor Líder</td>
+            <td class="text-right">5 dias</td>
+        </tr>
+    
+        <tr>
+            <td>3</td>
+            <td>Desenvolvimento da Estrutura Comercial</td>
+            <td>Consultor de Vendas</td>
+            <td class="text-right">10 dias</td>
+        </tr>
+    
+        <tr>
+            <td>3</td>
+            <td>Plano de Prospecção de Clientes de Longo Prazo</td>
+            <td>Consultor de Vendas</td>
+            <td class="text-right">5 dias</td>
+        </tr>
+    
+        <tr>
+            <td>3</td>
+            <td>Definição do Plano de Carreira</td>
+            <td>Consultor de RH</td>
+            <td class="text-right">5 dias</td>
+        </tr>
+    
+        <tr>
+            <td>4</td>
+            <td>Relatórios Mensais de Desempenho</td>
+            <td>Analista de Dados</td>
+            <td class="text-right">5 dias</td>
+        </tr>
+    
+        <tr>
+            <td>4</td>
+            <td>Reuniões de Acompanhamento e Otimização</td>
+            <td>Consultor Líder</td>
+            <td class="text-right">2 dias</td>
+        </tr>
+    
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="details">
+            <div class="container">
+                <h2>Detalhes da Parceria</h2>
+                
+                <h3>Escopo Detalhado</h3>
+                <div class="card" style="margin-top: 1rem;">
+                    <ul class="scope-list">
+                        
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Relatório de Diagnóstico Detalhado</h4>
+                <p>Responsável: Consultor Líder | Prazo: 7 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Definição de KPIs e Metas</h4>
+                <p>Responsável: Consultor Líder | Prazo: 3 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Mapeamento de Processos de Gestão de Tráfego</h4>
+                <p>Responsável: Consultor Líder | Prazo: 5 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Implementação de Ferramentas de Automação com IA</h4>
+                <p>Responsável: Especialista em IA | Prazo: 15 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Criação de Manual de Treinamento</h4>
+                <p>Responsável: Consultor Líder | Prazo: 5 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Desenvolvimento da Estrutura Comercial</h4>
+                <p>Responsável: Consultor de Vendas | Prazo: 10 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Plano de Prospecção de Clientes de Longo Prazo</h4>
+                <p>Responsável: Consultor de Vendas | Prazo: 5 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Definição do Plano de Carreira</h4>
+                <p>Responsável: Consultor de RH | Prazo: 5 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Relatórios Mensais de Desempenho</h4>
+                <p>Responsável: Analista de Dados | Prazo: 5 dias</p>
+            </div>
+        </li>
+    
+        <li>
+            <div class="check-icon">✓</div>
+            <div>
+                <h4>Reuniões de Acompanhamento e Otimização</h4>
+                <p>Responsável: Consultor Líder | Prazo: 2 dias</p>
+            </div>
+        </li>
+    
+                    </ul>
+                </div>
+                
+                <h3 style="margin-top: 3rem;">Investimento</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Entregável</th>
+                            <th class="text-right">Valor</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+        <tr>
+            <td>Relatório de Diagnóstico Detalhado</td>
+            <td class="text-right">R$ 6.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Definição de KPIs e Metas</td>
+            <td class="text-right">R$ 3.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Mapeamento de Processos de Gestão de Tráfego</td>
+            <td class="text-right">R$ 5.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Implementação de Ferramentas de Automação com IA</td>
+            <td class="text-right">R$ 15.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Criação de Manual de Treinamento</td>
+            <td class="text-right">R$ 4.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Desenvolvimento da Estrutura Comercial</td>
+            <td class="text-right">R$ 8.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Plano de Prospecção de Clientes de Longo Prazo</td>
+            <td class="text-right">R$ 4.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Definição do Plano de Carreira</td>
+            <td class="text-right">R$ 3.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Relatórios Mensais de Desempenho</td>
+            <td class="text-right">R$ 2.000,00</td>
+        </tr>
+    
+        <tr>
+            <td>Reuniões de Acompanhamento e Otimização</td>
+            <td class="text-right">R$ 2.500,00</td>
+        </tr>
+    
+                    </tbody>
+                </table>
+                
+                <div class="total-investment">
+                    <p>Valor Total do Projeto</p>
+                    <p class="total-value">R$ 52.500,00</p>
+                </div>
+
+                <div>
+                    <h3>Condições de Pagamento:</h3>
+                    <p>50% na assinatura do contrato e 50% na entrega final.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <img src="https://raw.githubusercontent.com/Clebito2/layout/main/Logo%20live%20oficial-34.png" alt="Logo Live Liderança & Vendas">
+            <p>Live Liderança & Vendas</p>
+            <p>Alta performance começa com atitude.</p>
+            <p style="margin-top: 1rem;">Luiz Portal - luizportal@ecossistemalive.com.br</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+    
